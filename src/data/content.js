@@ -17,8 +17,36 @@ export const services = [
 ]
 
 export const projects = [
-  { name: 'Morrow', type: 'Brand identity / Digital', color: 'lime', mark: 'm' },
-  { name: 'Noon', type: 'Art direction / Web', color: 'coral', mark: 'n' },
-  { name: 'Forme', type: 'Strategy / Experience', color: 'blue', mark: 'f' },
-  { name: 'Serein', type: 'Brand identity / Campaign', color: 'violet', mark: 's' },
+  {
+    name: 'Morrow',
+    type: 'Brand identity / Digital',
+    color: 'lime',
+    mark: 'm',
+    image: '/images/branding-project.webp',
+    alt: 'Brand identity and design system shown on a large monitor',
+  },
+  {
+    name: 'Noon',
+    type: 'Art direction / Web',
+    color: 'coral',
+    mark: 'n',
+    image: '/images/web-design-project.webp',
+    alt: 'Website interface designs displayed in Adobe Photoshop',
+  },
+  {
+    name: 'Forme',
+    type: 'Strategy / Experience',
+    color: 'blue',
+    mark: 'f',
+    image: '/images/digital-art-project.webp',
+    alt: 'Colorful retro digital creative hardware setup',
+  },
+  {
+    name: 'Serein',
+    type: 'Brand identity / Campaign',
+    color: 'violet',
+    mark: 's',
+    image: '/images/marketing-project.webp',
+    alt: 'Creative marketing workspace with laptop and planning materials',
+  },
 ]

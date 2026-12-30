@@ -6,7 +6,7 @@ export default function ContactSection() {
   const { sent, submitInquiry, resetForm } = useContactForm()
 
   return (
-    <section className="contact" id="contact">
+    <section className="contact" id="contact" data-reveal>
       <div className="contact-intro">
         <p className="eyebrow">03 / Start something</p>
         <h2>Have a bold idea?<br /><em>Let&apos;s make it real.</em></h2>

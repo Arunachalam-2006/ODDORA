@@ -1,5 +1,6 @@
 'use client'
 
+import useRevealAnimation from './hooks/useRevealAnimation'
 import Header from './components/layout/Header'
 import Footer from './components/layout/Footer'
 import HeroSection from './components/sections/HeroSection'
@@ -8,8 +9,10 @@ import PortfolioSection from './components/sections/PortfolioSection'
 import ContactSection from './components/sections/ContactSection'
 
 export default function App() {
+  const containerRef = useRevealAnimation()
+
   return (
-    <>
+    <div ref={containerRef}>
       <Header />
       <main>
         <HeroSection />
@@ -18,6 +21,6 @@ export default function App() {
         <ContactSection />
       </main>
       <Footer />
-    </>
+    </div>
   )
 }

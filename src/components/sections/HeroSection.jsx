@@ -17,6 +17,14 @@ export default function HeroSection() {
         <div className="orb orb-one" />
         <div className="orb orb-two" />
         <div className="hero-card">
+          <img
+            className="hero-card-image"
+            src="/images/hero-creative.webp"
+            alt=""
+            loading="eager"
+            fetchPriority="high"
+          />
+          <div className="hero-card-overlay" />
           <span className="card-label">Strategy · Design · Build</span>
           <div className="card-word">oddora</div>
           <span className="card-index">O / 01</span>

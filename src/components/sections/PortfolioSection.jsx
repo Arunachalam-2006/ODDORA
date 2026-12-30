@@ -1,8 +1,11 @@
+'use client'
+
+import Image from 'next/image'
 import { projects } from '../../data/content'
 
 export default function PortfolioSection() {
   return (
-    <section className="section portfolio" id="work">
+    <section className="section portfolio" id="work" data-reveal>
       <div className="section-heading portfolio-heading">
         <div>
           <p className="eyebrow">02 / Selected work</p>
@@ -14,6 +17,12 @@ export default function PortfolioSection() {
         {projects.map((project) => (
           <article className={`project project-${project.color}`} key={project.name}>
             <div className="project-image">
+              <Image
+                src={project.image}
+                alt={project.alt}
+                fill
+                sizes="(max-width: 700px) 92vw, 45vw"
+              />
               <span className="project-mark">{project.mark}</span>
               <span className="project-decor" />
               <span className="project-open" aria-hidden="true">↗</span>

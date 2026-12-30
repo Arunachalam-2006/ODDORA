@@ -99,6 +99,17 @@ src/
 - Reduced-motion accessibility preference
 - App Router SEO metadata
 
+## 📷 Image credits
+
+The locally optimized WebP images are sourced from Unsplash and used under the
+[Unsplash License](https://unsplash.com/license):
+
+- [Creative studio](https://images.unsplash.com/photo-1556761175-b413da4baf72)
+- [Brand design](https://images.unsplash.com/photo-1558655146-d09347e92766)
+- [Web design](https://images.unsplash.com/photo-1559028012-481c04fa702d)
+- [Digital art](https://images.unsplash.com/photo-1550745165-9bc0b252726f)
+- [Marketing workspace](https://images.unsplash.com/photo-1533750516457-a7f992034fec)
+
 ## 📦 Deployment
 
 The project can be deployed directly to [Vercel](https://vercel.com/new):

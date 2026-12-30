@@ -27,6 +27,11 @@ body {
   background: var(--paper);
 }
 
+img {
+  display: block;
+  max-width: 100%;
+}
+
 button,
 input,
 textarea {
